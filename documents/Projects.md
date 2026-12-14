@@ -7,6 +7,8 @@ Wording matches the CV exactly.
 
 ## Index
 
+0. [TableBookings – Multi-Tenant Restaurant Reservation Platform (UK)](#0-tablebookings--multi-tenant-restaurant-reservation-platform-uk)
+0. [1000 Club (BAHF) – Trade Federation Membership and Lead-Generation Platform (UK)](#0b-1000-club-bahf--trade-federation-membership-and-lead-generation-platform-uk)
 1. [YourBot – Multi-Tenant SaaS AI Commerce Platform (USA)](#1-yourbot--multi-tenant-saas-ai-commerce-platform-usa)
 2. [RENAISSANCE Reservation System – Sports, GYM, Yoga Facilities Hub ( Japanese)](#2-renaissance-reservation-system--sports-gym-yoga-facilities-hub--japanese)
 3. [Tokisuki – Luxury Watch E-Commerce (Japanese)](#3-tokisuki--luxury-watch-e-commerce-japanese)
@@ -22,6 +24,32 @@ Wording matches the CV exactly.
 13. [BRACNet Website Development](#13-bracnet-website-development)
 14. [Shanta Utopia SPA (Shanta Holdings)](#14-shanta-utopia-spa-shanta-holdings)
 15. [EduTech Platform – Newton Dream School](#15-edutech-platform--newton-dream-school)
+
+---
+
+## 0. TableBookings – Multi-Tenant Restaurant Reservation Platform (UK)
+
+**2026 – present** · Associated with ChefOnline Partners (Amber Software Solutions)
+
+**Role:** Lead Developer and Project Architect (Laravel, Blade, Tailwind CSS, Alpine.js, MySQL, Docker, Stripe)
+
+- Led the build of a UK multi-restaurant booking platform with a capacity engine that never overbooks, floor-plan seating for large parties, a role-based multi-tenant admin panel and passwordless one-time-code sign-in for guests.
+- Integrated Stripe card holds with 3-D Secure for no-show fees, and kept the ChefOnline partner API in sync through queued, idempotent jobs.
+
+**Live:** <https://stg.tablebookings.co.uk> (staging)
+
+---
+
+## 0b. 1000 Club (BAHF) – Trade Federation Membership and Lead-Generation Platform (UK)
+
+**2026 – present** · Associated with ChefOnline Partners (Amber Software Solutions)
+
+**Role:** Lead Developer and Project Architect (React.js, Inertia.js, Laravel, MySQL/MariaDB, Tailwind CSS, Docker)
+
+- Led the platform from requirements (an SRS of 151 traceable requirements) through UI/UX, development and launch, for a UK hospitality federation connecting thousands of restaurant owners with industry suppliers.
+- Built a QR-to-web lead-capture funnel with OTP verification, email and SMS confirmation, reCAPTCHA and per-route rate limiting, scaled to handle 600 gala guests registering at once from one venue network.
+
+**Live:** <https://1000club.co.uk>
 
 ---
 
@@ -219,4 +247,4 @@ Associated with DreamOnline Limited
 
 ---
 
-_15 projects. Regenerated from the CV — edit the CV, then re-run the generator._
+_17 projects. Regenerated from the CV — edit the CV, then re-run the generator._
